@@ -1,0 +1,41 @@
+/* Google font */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --primary: #1769aa;
+  --primary-dark: #0f4f82;
+  --accent: #f5a623;
+  --bg: #0f172a;
+  --card-bg: #ffffff;
+  --border-soft: rgba(148, 163, 184, 0.4);
+  --text-main: #0f172a;
+  --text-muted: #64748b;
+}
+
+body {
+  font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+
+  /* 2 layer background: dark overlay + image */
+  background-image:
+    radial-gradient(circle at top, rgba(15, 23, 42, 0.95), rgba(2, 6, 23, 0.99)),
+    url("bg.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  min-height: 100vh;
+  color: var(--text-main);
+}
+
+#root {
+  min-height: 100vh;
+}
